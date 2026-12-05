@@ -7,13 +7,14 @@ I love building interactive applications—from real-time sign language recognit
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Java](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-
+<p align="left">
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="Java" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+</p>
 ---
 
 ### 🚀 Featured Projects
